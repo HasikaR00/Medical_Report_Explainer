@@ -1,0 +1,158 @@
+[
+    {
+        "parameter": "Hemoglobin (Male)",
+        "range": "12.3-17.0",
+        "unit": "g/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297 (Apollo Hospitals multicentric study, n=10,665)"
+    },
+    {
+        "parameter": "Hemoglobin (Female)",
+        "range": "9.9-14.3",
+        "unit": "g/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297 (Apollo Hospitals multicentric study, n=10,665)"
+    },
+    {
+        "parameter": "Platelet Count (Male)",
+        "range": "1.3-3.8",
+        "unit": "Lakhs/uL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Platelet Count (Female)",
+        "range": "1.3-4.2",
+        "unit": "Lakhs/uL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "ESR (Male)",
+        "range": "2-22",
+        "unit": "mm/h",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297 - notably almost 2x higher than commonly used Western reference upper limit"
+    },
+    {
+        "parameter": "ESR (Female)",
+        "range": "4-55",
+        "unit": "mm/h",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Fasting Blood Glucose (Male)",
+        "range": "78-110",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Fasting Blood Glucose (Female)",
+        "range": "76-108",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Serum Creatinine (Male)",
+        "range": "0.7-1.2",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Serum Creatinine (Female)",
+        "range": "0.6-0.9",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Serum Uric Acid (Male)",
+        "range": "3.5-8.2",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297 - higher upper limit than commonly used Western reference (3.0-7.2)"
+    },
+    {
+        "parameter": "Serum Uric Acid (Female)",
+        "range": "2.7-6.5",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Total Cholesterol (Male)",
+        "range": "115-254",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297 - significantly higher than commonly recommended ideal value (<200)"
+    },
+    {
+        "parameter": "Total Cholesterol (Female)",
+        "range": "117-252",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "HDL Cholesterol (Male)",
+        "range": "25-61",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "HDL Cholesterol (Female)",
+        "range": "29-70",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "LDL Cholesterol (Male)",
+        "range": "60-176",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "LDL Cholesterol (Female)",
+        "range": "61-170",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Triglycerides (Male)",
+        "range": "55-267",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297 - notably higher than commonly used reference (<150)"
+    },
+    {
+        "parameter": "Triglycerides (Female)",
+        "range": "52-207",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Total Bilirubin (Male)",
+        "range": "0.3-1.2",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "Total Bilirubin (Female)",
+        "range": "0.3-1.0",
+        "unit": "mg/dL",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "AST/SGOT (Male)",
+        "range": "14-42",
+        "unit": "U/L",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "AST/SGOT (Female)",
+        "range": "12-37",
+        "unit": "U/L",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "GGT (Male)",
+        "range": "13-61",
+        "unit": "U/L",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    },
+    {
+        "parameter": "GGT (Female)",
+        "range": "10-39",
+        "unit": "U/L",
+        "source": "Sairam et al., Indian J Clin Biochem 2014;29(3):290-297"
+    }
+]

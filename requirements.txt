@@ -1,0 +1,23 @@
+# --- Core app ---
+streamlit==1.40.2
+python-dotenv==1.0.1
+
+# --- PDF / OCR extraction ---
+pymupdf==1.24.14          # imported as `fitz`
+pytesseract==0.3.13
+pillow==10.4.0
+
+# --- LLM (Groq) ---
+groq==1.5.0
+
+# --- RAG stack ---
+langchain==0.3.14
+langchain-community==0.3.14
+langchain-huggingface==0.1.2
+langchain-text-splitters==0.3.4
+faiss-cpu==1.13.2     # 1.9.0 has no wheel for py3.11/3.13 - this version does
+sentence-transformers==3.3.1
+pypdf==5.1.0
+
+# --- Audio (optional voice summary feature) ---
+gTTS==2.5.4
